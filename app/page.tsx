@@ -255,7 +255,7 @@ export default function Home() {
             </a>
             <a
               className="social-placeholder"
-              href="https://github.com/Norbert052"
+              href="https://github.com/NorbertVillegas"
               target="_blank"
               rel="noreferrer"
             >
